@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Albums | AchieMedia</title>
+  <link rel="icon" type="image/png" href="assets/logos/am-icon.png" />
+  <meta name="description" content="AchieMedia albums, boxes and USB keepsakes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/wedding.css" />
+<link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <meta name="theme-color" content="#000000" />
+  <script src="js/sw-register.js" defer></script>
+</head>
+<body class="inner">
+
+  <header class="site-header">
+    <nav class="nav-left"><a href="index.html#top">Home</a><a href="index.html#films">Films</a><a href="index.html#about">Meet Achie</a></nav>
+    <a href="index.html#top" class="brand"><img class="logo-tall" src="assets/logos/am-stacked-gold.png" alt="AchieMedia" /><img class="logo-row" src="assets/logos/am-row-gold.png" alt="AchieMedia" /></a>
+    <div class="side">
+      <nav><a href="index.html#packages">Packages</a><a href="index.html#contact">Contact</a></nav>
+      <div class="actions">
+        <a href="start-project.html" class="start-btn">Start Project</a>
+        <button type="button" class="theme-toggle" aria-label="Switch between light and dark">&#9680;</button>
+        <button class="hamburger" id="menuToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <nav class="mobile-drawer" id="mobileDrawer">
+    <img src="assets/logos/am-stacked-black.png" alt="AchieMedia" />
+    <a href="index.html#films">The Films</a>
+    <a href="index.html#about">Meet Achie</a>
+    <a href="index.html#packages">Packages</a>
+    <a href="index.html#contact">Contact</a>
+    <button type="button" class="theme-toggle drawer-theme" aria-label="Switch between light and dark">&#9680; Light / dark</button>
+    <a href="start-project.html" class="drawer-cta">Start Project</a>
+  </nav>
+
+  <main id="top">
+    <article class="wrap detail">
+      <a class="back" href="index.html#albums">&larr; All albums and keepsakes</a>
+      <div class="detail-grid">
+        <figure><img id="itemImage" src="" alt="" /><div class="thumbs" id="itemThumbs"></div><figcaption class="fine">AI-generated illustration. The finished product may differ.</figcaption></figure>
+        <div>
+          <p class="kind" id="itemKind"></p>
+          <h1 class="caps" id="itemName"></h1>
+          <p class="sub" id="itemIntro"></p>
+          <dl id="itemRows"></dl>
+          <p>Priced on enquiry. Colours and options are confirmed with you before anything is made.</p>
+          <a class="button" id="itemChoose" href="start-project.html?event=wedding">Choose this</a>
+        </div>
+      </div>
+      <nav class="pager" aria-label="More keepsakes"><a id="itemPrev" href="album.html"></a><a id="itemNext" href="album.html"></a></nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav><a href="index.html#top">Home</a><a href="index.html#films">Films</a><a href="index.html#packages">Investment</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+      <img src="assets/logos/am-stacked-gold.png" alt="AchieMedia" />
+      <p>Event films across the UK.<br /><a href="mailto:info@str84wrd.com">info@str84wrd.com</a></p>
+    </div>
+    <p class="small">&copy; 2026 AchieMedia. The opening film, banners, detail pictures and most event clips are AI-generated illustrations, not from client events.</p>
+  </footer>
+
+  <script src="js/albums.js"></script>
+  <script src="js/wedding.js"></script>
+</body>
+</html>

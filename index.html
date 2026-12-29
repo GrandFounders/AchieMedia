@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AchieMedia | Event Films &amp; Videography | UK</title>
+  <link rel="icon" type="image/png" href="assets/logos/am-icon.png" />
+  <meta name="description" content="AchieMedia: natural, cinematic videography for weddings, christenings, funerals, parties and corporate events across the UK. Meet Achie and build your package." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/theme.css" />
+  <link rel="stylesheet" href="css/wedding.css" />
+<link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <meta name="theme-color" content="#000000" />
+  <script src="js/sw-register.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav-left"><a href="#top" class="current">Home</a><a href="#films">Films</a><a href="#about">Meet Achie</a></nav>
+    <a href="#top" class="brand"><img class="logo-tall" src="assets/logos/am-stacked-gold.png" alt="AchieMedia" /><img class="logo-row" src="assets/logos/am-row-gold.png" alt="AchieMedia" /></a>
+    <div class="side">
+      <nav><a href="#packages">Packages</a><a href="#contact">Contact</a></nav>
+      <div class="actions">
+        <a href="start-project.html" class="start-btn">Start Project</a>
+        <button type="button" class="theme-toggle" aria-label="Switch between light and dark">&#9680;</button>
+        <button class="hamburger" id="menuToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <nav class="mobile-drawer" id="mobileDrawer">
+    <img src="assets/logos/am-stacked-black.png" alt="AchieMedia" />
+    <a href="#films">The Films</a>
+    <a href="#about">Meet Achie</a>
+    <a href="#packages">Packages</a>
+    <a href="#contact">Contact</a>
+    <button type="button" class="theme-toggle drawer-theme" aria-label="Switch between light and dark">&#9680; Light / dark</button>
+    <a href="start-project.html" class="drawer-cta">Start Project</a>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <video autoplay muted loop playsinline poster="assets/hero/hero-occasions.jpg"><source src="assets/hero/hero-occasions.mp4" type="video/mp4" /></video>
+      <h1>Films for life's big moments, told straight from the heart</h1>
+    </section>
+
+    <section class="wrap welcome">
+      <p class="title">AchieMedia Films</p><hr />
+      <p>Hi, I'm Achie, a UK videographer.</p>
+      <p>Natural, cinematic films of weddings, christenings, funerals, private parties and corporate events, so you can remember the day as it really felt: the laughs, the tears and the little moments between people.</p>
+      <p>I work quietly and unobtrusively, so you can get on with your day.</p>
+    </section>
+
+    <section class="photo" style="background-image:url(assets/site/confetti-soft.jpg)"><h2>A film to watch<br />again and again</h2></section>
+
+    <section id="about" class="wrap meet">
+      <figure class="portrait"><img src="assets/achie/portrait.jpg" alt="Achie with a cinema camera" /><figcaption>Achie. Portrait AI-generated from his photo.</figcaption></figure>
+      <div class="intro">
+        <h2 class="caps">A background in video production</h2><i class="stem"></i><p class="sub">to capturing the days that matter</p>
+        <div class="ruled"><p>More than 500 events have been captured to date. I bring cinema cameras, proper audio and a calm presence, and film in 4K and 8K.</p><p>If you are looking for a videographer in the UK, send a message with your occasion, date and venue and we can talk it through.</p></div>
+        <a class="under" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section class="photo right" style="background-image:url(assets/site/dance-soft.jpg)">
+      <div><h2>500+ events captured</h2><hr /><h2>Filmed in 4K and 8K</h2></div>
+    </section>
+
+    <section id="films" class="wrap centred">
+      <h2 class="caps">Films</h2><i class="stem"></i><p class="sub">Press play</p>
+      <div class="reels">
+        <figure class="reel wide">
+          <div class="player"><video preload="none" playsinline poster="assets/stills/venue.jpg"><source src="assets/hero/hero-slideshow.mp4" type="video/mp4" /></video><button type="button" class="play" aria-label="Play the highlights film"></button></div>
+          <figcaption>Wedding highlights</figcaption>
+        </figure>
+        <figure class="reel">
+          <div class="player"><video preload="none" playsinline poster="assets/stills/father.jpg"><source src="assets/events/wedding.mp4" type="video/mp4" /></video><button type="button" class="play" aria-label="Play the ceremony film"></button></div>
+          <figcaption>A wedding ceremony</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="intro">
+        <h2 class="caps">How we work</h2><i class="stem"></i><p class="sub">Documentary first, a little direction only when it helps</p>
+        <div class="ruled"><p>Most of the day is filmed as it happens. When the light is good, we take a few minutes for the people at the centre of it.</p><p>Afterwards you choose what you keep: a short highlight, the service and speeches in full, or the whole story.</p></div>
+        <a class="under" href="#packages">See the packages</a>
+      </div>
+    </section>
+
+    <section class="photo" style="background-image:url(assets/site/rings-soft.jpg)"></section>
+
+    <section id="packages" class="wrap centred">
+      <h2 class="caps">Investment</h2><i class="stem"></i><p class="sub">Choose your occasion, then video or photos</p>
+      <div class="events" id="investEvents" role="group" aria-label="Type of event"></div>
+      <div class="events kinds" id="investKinds" role="group" aria-label="Video or photo prices"></div>
+      <p class="keeps" id="investNote"></p>
+      <div class="tiers" id="investTiers"></div>
+      <ul class="pills" id="investPills"></ul>
+    </section>
+
+    <section id="albums" class="wrap centred">
+      <h2 class="caps">Albums &amp; keepsakes</h2><i class="stem"></i><p class="sub">Choose the keepsake you want to hold on to</p>
+      <div class="covers">
+        <figure><a href="album.html?type=leather"><img src="assets/covers/leather.jpg" alt="Leather album cover" loading="lazy" /><figcaption>Leather</figcaption></a></figure>
+        <figure><a href="album.html?type=glass"><img src="assets/covers/glass.jpg" alt="Glass album cover" loading="lazy" /><figcaption>Glass</figcaption></a></figure>
+        <figure><a href="album.html?type=acrylic"><img src="assets/covers/acrylic.jpg" alt="Acrylic album cover" loading="lazy" /><figcaption>Acrylic</figcaption></a></figure>
+        <figure><a href="album.html?type=linen"><img src="assets/covers/linen.jpg" alt="Linen album cover" loading="lazy" /><figcaption>Linen</figcaption></a></figure>
+        <figure><a href="album.html?type=photo"><img src="assets/covers/photo.jpg" alt="Photo album cover" loading="lazy" /><figcaption>Photo</figcaption></a></figure>
+        <figure><a href="album.html?type=velvet"><img src="assets/covers/velvet.jpg" alt="Velvet album cover" loading="lazy" /><figcaption>Velvet</figcaption></a></figure>
+        <figure><a href="album.html?type=half"><img src="assets/covers/half.jpg" alt="Half photo album cover" loading="lazy" /><figcaption>Half photo</figcaption></a></figure>
+        <figure><a href="album.html?type=window"><img src="assets/covers/window.jpg" alt="Acrylic window album cover" loading="lazy" /><figcaption>Acrylic window</figcaption></a></figure>
+        <figure><a href="album.html?type=gift-set"><img src="assets/covers/gift-set.jpg" alt="Gift set" loading="lazy" /><figcaption>Gift set</figcaption></a></figure>
+        <figure><a href="album.html?type=photo-box"><img src="assets/covers/photo-box.jpg" alt="Photo box" loading="lazy" /><figcaption>Photo box</figcaption></a></figure>
+        <figure><a href="album.html?type=usb-box"><img src="assets/covers/usb-box.jpg" alt="USB box" loading="lazy" /><figcaption>USB box</figcaption></a></figure>
+        <figure><a href="album.html?type=folio"><img src="assets/covers/folio.jpg" alt="Folio box" loading="lazy" /><figcaption>Folio box</figcaption></a></figure>
+        <figure><a href="album.html?type=crystal-usb"><img src="assets/covers/crystal-usb.jpg" alt="Crystal USB" loading="lazy" /><figcaption>Crystal USB</figcaption></a></figure>
+        <figure><a href="album.html?type=wooden-usb"><img src="assets/covers/wooden-usb.jpg" alt="Wooden USB" loading="lazy" /><figcaption>Wooden USB</figcaption></a></figure>
+      </div>
+      <p class="keeps">Crystal USB sticks come in silver, gold, rose gold or black. Albums, boxes and USBs are priced on enquiry.</p>
+      <p class="fine">Pictures are AI-generated illustrations. The finished product may differ.</p>
+      <a class="under" href="start-project.html?event=wedding">Choose yours</a>
+    </section>
+
+    <section class="wrap steps">
+      <article><span>01</span><h3>Say hello</h3><p>Tell us the occasion, the date, the venue and what matters most to you.</p></article>
+      <article><span>02</span><h3>Build your package</h3><p>Choose your operators, films and extras.</p></article>
+      <article><span>03</span><h3>Enjoy your day</h3><p>We film discreetly while you celebrate.</p></article>
+    </section>
+
+    <section class="wrap faq">
+      <h2>Good to know</h2>
+      <details><summary>Can we choose which films we get?</summary><p>Yes. Pick them in the package builder and they are included in your enquiry.</p></details>
+      <details><summary>How do we get a price?</summary><p>Camera operator prices for each occasion are listed above. Send your selection for a price on films and extras.</p></details>
+      <details><summary>What do you film?</summary><p>Weddings, christenings, funerals, private parties, corporate events and <a href="start-project.html">anything else worth keeping</a>.</p></details>
+    </section>
+
+    
+    <section class="photo quote" style="background-image:url(assets/site/vows-soft.jpg)">
+      <blockquote><span>Our promise</span><p>Your day, filmed as it really felt. Nothing staged, nothing forced, and a film that is unmistakably yours, whatever the occasion.</p></blockquote>
+    </section>
+
+    <section id="contact" class="dark">
+      <div class="wrap narrow">
+        <h2>Check your date</h2>
+        <form id="enquiry">
+          <input name="name" placeholder="Your name" aria-label="Your name" required />
+          <select name="occasion" aria-label="Occasion"><option>Wedding</option><option>Funeral</option><option>Corporate event</option><option>Private party</option><option>Christening</option><option>Other</option></select>
+          <input name="email" type="email" placeholder="Email address" aria-label="Email address" required />
+          <input name="date" type="date" aria-label="Event date" />
+          <input name="venue" placeholder="Venue" aria-label="Venue" />
+          <textarea name="message" rows="5" placeholder="Tell us about your day" aria-label="Message"></textarea>
+          <button class="button gold">Send enquiry</button>
+          <p class="note">This opens your email app with the message filled in.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav><a href="#top">Home</a><a href="#films">Films</a><a href="#packages">Investment</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      <img src="assets/logos/am-stacked-gold.png" alt="AchieMedia" />
+      <p>Event films across the UK.<br /><a href="mailto:info@str84wrd.com">info@str84wrd.com</a></p>
+    </div>
+    <p class="small">&copy; 2026 AchieMedia. The opening film, banners, detail pictures and most event clips are AI-generated illustrations, not from client events.</p>
+  </footer>
+
+  <script src="js/pricing.js"></script>
+  <script src="js/investment.js"></script>
+  <script src="js/wedding.js"></script>
+</body>
+</html>
