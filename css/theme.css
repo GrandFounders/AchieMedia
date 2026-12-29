@@ -1,0 +1,15 @@
+/* AchieMedia palette: white, black and champagne. Change colours here only. */
+:root {
+  --bg:#ffffff; --surface:#ffffff; --band:#f6f6f4; --ink:#111111; --muted:#777777; --line:#e4e2dc;
+  --title:#111111; --accent:#111111; --on-accent:#ffffff; --glow:#ded3ad;
+  --deep:#000000; --on-deep:#ffffff; --footer:#000000;
+  color-scheme:light;
+}
+:root[data-theme="dark"] {
+  --bg:#0c0c0c; --surface:#151515; --band:#121212; --ink:#efefed; --muted:#9a9a97; --line:#2a2a28;
+  --title:#efefed; --accent:#efefed; --on-accent:#0c0c0c; --glow:#ded3ad;
+  --deep:#000000; --on-deep:#ffffff; --footer:#000000;
+  color-scheme:dark;
+}
+.theme-toggle { background:none; border:1px solid currentColor; border-radius:99px; width:34px; height:34px; color:inherit; cursor:pointer; font-size:1rem; line-height:1; }
+.start-btn { border:1px solid var(--glow); color:var(--glow) !important; padding:.45rem 1rem; white-space:nowrap; text-decoration:none; text-transform:uppercase; letter-spacing:.1em; font-size:.9rem; }

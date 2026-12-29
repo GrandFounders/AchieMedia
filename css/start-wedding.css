@@ -1,0 +1,59 @@
+/* The picker in the site palette (css/theme.css), at every screen width. */
+body, body.min-h-screen { background:var(--bg); color:var(--ink); }
+body::before { display:none; }
+body header { background:var(--deep) !important; color:var(--on-deep); }
+body header a, body header #progressText { color:var(--on-deep); }
+body main .phase-panel h2, body main .phase-panel h2 span { color:var(--ink); }
+body main .phase-panel p, body main #btnSeeAll, body .dial-carousel-label, body .summary-key { color:var(--muted); }
+body .progress-dot { background:var(--line); }
+body .progress-dot.done { background:var(--glow); }
+body .progress-dot.active { background:var(--accent); }
+body .service-card, body .dial-item, body main .rounded-2xl { background:var(--surface); border-color:var(--line); }
+body .service-card.checked { border-color:var(--accent); }
+body .service-check { border-color:var(--muted); }
+body .service-card.checked .service-check { background:var(--glow); border-color:var(--glow); }
+body .service-label, body .summary-value, body .dial-item-label, body .dial-item.selected .dial-item-label { color:var(--ink); }
+body .service-desc { color:var(--muted); }
+body .dial-item.selected { border-color:var(--accent); box-shadow:none; }
+body .summary-row { border-color:var(--line); }
+body .action-btn { background:var(--deep); color:var(--on-deep); }
+body .btn-back { color:var(--ink); border-color:var(--line); }
+body .btn-next, body .btn-quote { background:var(--accent); color:var(--on-accent); }
+body .btn-next:disabled { background:var(--line); color:var(--muted); }
+body main .stack-card .stack-card-label p, body .stack-card-label h3 { color:#fff; }
+body .service-card.disabled, body .service-card.disabled:hover { opacity:.45; cursor:not-allowed; background:var(--band); }
+
+#weddingOptions fieldset, #photoOptions fieldset { border:0; padding:0; margin:0 0 1.25rem; display:flex; flex-wrap:wrap; gap:.5rem; }
+#weddingOptions legend, #photoOptions legend { margin-bottom:.5rem; font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+#weddingOptions .chip, #photoOptions .chip { cursor:pointer; }
+#weddingOptions input, #photoOptions input { position:absolute; opacity:0; }
+#weddingOptions .chip span, #photoOptions .chip span { display:block; padding:.6rem .9rem; border:1px solid var(--line); background:var(--surface); border-radius:12px; font-size:.875rem; }
+#weddingOptions input:checked + span, #photoOptions input:checked + span { background:var(--accent); border-color:var(--accent); color:var(--on-accent); }
+#weddingOptions input:focus-visible + span, #photoOptions input:focus-visible + span { outline:2px solid var(--glow); outline-offset:2px; }
+
+/* Same type as the home page. */
+body, body button, body input, body a { font-family:'Jost', system-ui, sans-serif; }
+body h1, body h2, body h3, body h2 span { font-family:'Cormorant Garamond', Georgia, serif !important; font-weight:600; }
+
+/* Cover type pictures: larger, so each finish can be seen. */
+#dialTrack2Inner .dial-item-img-wrap { width:88px; height:88px; }
+#dialTrack2Inner .dial-item-label { white-space:nowrap; }
+
+/* Quote form */
+#quoteForm { display:grid; gap:.75rem; }
+#quoteForm input, #quoteForm textarea { width:100%; font:inherit; padding:.75rem 1rem; border:1px solid var(--line); border-radius:8px; background:var(--surface); color:var(--ink); }
+body main .phase-panel .quote-note { font-size:.85rem; text-align:center; }
+
+/* Side menu on small screens, holding the theme button */
+.menu-button, .side-menu, .menu-shade { display:none; }
+@media (max-width:1100px) {
+  body header .theme-toggle { display:none; }
+  .menu-button { display:flex; flex-direction:column; justify-content:center; gap:5px; width:28px; height:28px; background:none; border:0; cursor:pointer; }
+  .menu-button span { height:2px; background:currentColor; border-radius:2px; }
+  .menu-shade.open { display:block; position:fixed; inset:0; z-index:99; background:rgba(0,0,0,.5); }
+  .side-menu { display:flex; flex-direction:column; position:fixed; top:0; right:0; bottom:0; z-index:100; width:280px; max-width:80vw; padding:2rem 1.5rem; overflow-y:auto; background:#fff; transform:translateX(100%); visibility:hidden; transition:transform .35s, visibility .35s; }
+  .side-menu.open { transform:none; visibility:visible; }
+  .side-menu a { padding:.875rem 0; color:#222; text-transform:uppercase; letter-spacing:.1em; text-decoration:none; border-bottom:1px solid rgba(0,0,0,.08); }
+  .side-menu .drawer-theme { width:auto; height:auto; align-self:flex-start; margin-top:1.25rem; padding:.5rem 1.1rem; font:inherit; color:#000; }
+}
+body main .phase-panel .included { text-align:center; margin-bottom:1.5rem; color:var(--ink); }
